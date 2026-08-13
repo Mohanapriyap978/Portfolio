@@ -1,0 +1,594 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Mohanapriya P | Electronics & Communication Engineer Portfolio</title>
+    
+    <!-- SEO Meta Tags -->
+    <meta name="description" content="Professional portfolio of Mohanapriya P, an Electronics and Communication Engineering (ECE) student at Sri Eshwar College of Engineering. Passionate about software development, web scraper portals, data science, and competitive programming.">
+    <meta name="keywords" content="Mohanapriya P, ECE, Sri Eshwar College of Engineering, Software Developer, Python, Django, Data Science, Portfolio, Student, Web Development">
+    <meta name="author" content="Mohanapriya P">
+    
+    <!-- OpenGraph Meta Tags (for social share preview) -->
+    <meta property="og:title" content="Mohanapriya P | ECE Student & Developer Portfolio">
+    <meta property="og:description" content="Explore projects, skills, certifications, and achievements of Mohanapriya P, specializing in web scraping, data analysis, and software development.">
+    <meta property="og:image" content="assets/profile.png">
+    <meta property="og:type" content="website">
+    <meta property="og:url" content="https://mohanapriya-ece.vercel.app">
+
+    <!-- Stylesheets -->
+    <link rel="stylesheet" href="style.css">
+
+    <!-- Lucide Icons CDN -->
+    <script src="https://unpkg.com/lucide@latest"></script>
+</head>
+<body>
+
+    <!-- Background glowing shapes for glassmorphism layout -->
+    <div class="bg-blobs">
+        <div class="blob blob-1"></div>
+        <div class="blob blob-2"></div>
+        <div class="blob blob-3"></div>
+    </div>
+
+    <!-- Header Navigation -->
+    <header>
+        <div class="logo" id="logo-nav">MOHANAPRIYA.P</div>
+        
+        <nav class="nav-menu" id="nav-menu">
+            <a href="#hero" class="nav-link active">Home</a>
+            <a href="#about" class="nav-link">About</a>
+            <a href="#education" class="nav-link">Education</a>
+            <a href="#skills" class="nav-link">Skills</a>
+            <a href="#projects" class="nav-link">Projects</a>
+            <a href="#certifications" class="nav-link">Certifications</a>
+            <a href="#achievements" class="nav-link">Achievements</a>
+            <a href="#contact" class="nav-link">Contact</a>
+        </nav>
+
+        <div class="nav-actions">
+            <!-- Theme Toggle Button -->
+            <button class="theme-toggle-btn" id="theme-toggle" aria-label="Toggle Theme">
+                <i data-lucide="sun" id="theme-icon-light" style="display: none;"></i>
+                <i data-lucide="moon" id="theme-icon-dark"></i>
+            </button>
+            <!-- Resume Download Button -->
+            <a href="assets/Mohanapriya_P_Resume.pdf" download="Mohanapriya_P_Resume.pdf" class="btn btn-primary btn-sm" id="btn-download-resume">
+                <i data-lucide="download"></i> Resume
+            </a>
+            <!-- Mobile Toggle -->
+            <button class="nav-toggle" id="nav-toggle" aria-label="Toggle Menu">
+                <i data-lucide="menu" id="menu-icon"></i>
+            </button>
+        </div>
+    </header>
+
+    <!-- MAIN SECTIONS -->
+
+    <!-- 1. Hero Section -->
+    <section id="hero">
+        <div class="hero-content reveal">
+            <span class="hero-subtitle-badge">ECE Undergrad</span>
+            <h1>Hi, I'm <br><span class="hero-gradient-text">Mohanapriya P</span></h1>
+            <div class="hero-title-role">
+                <span class="typing-container" id="typing-text">Electronics and Communication Engineering Student</span>
+            </div>
+            <p class="hero-desc">Passionate Developer | Problem Solver | Technology Enthusiast. Building intelligent web platforms, scraping applications, and designing future technologies.</p>
+            
+            <div class="hero-contact-info">
+                <div class="hero-contact-item">
+                    <i data-lucide="phone"></i>
+                    <span>+91 9789375291</span>
+                </div>
+                <div class="hero-contact-item">
+                    <i data-lucide="mail"></i>
+                    <a href="mailto:mohanapriya.p2025ece@sece.ac.in">mohanapriya.p2025ece@sece.ac.in</a>
+                </div>
+            </div>
+
+            <div class="hero-buttons">
+                <a href="#projects" class="btn btn-primary">
+                    View My Work <i data-lucide="arrow-right"></i>
+                </a>
+                <a href="#contact" class="btn btn-secondary">Contact Me</a>
+            </div>
+
+            <div class="hero-socials">
+                <a href="https://linkedin.com" target="_blank" rel="noopener noreferrer" class="social-icon" aria-label="LinkedIn">
+                    <i data-lucide="linkedin"></i>
+                </a>
+                <a href="https://github.com" target="_blank" rel="noopener noreferrer" class="social-icon" aria-label="GitHub">
+                    <i data-lucide="github"></i>
+                </a>
+            </div>
+        </div>
+
+        <div class="hero-image-wrapper reveal">
+            <div class="hero-image-bg-glow"></div>
+            <div class="hero-image-card">
+                <img src="assets/profile.png" alt="Mohanapriya P">
+            </div>
+        </div>
+    </section>
+
+    <!-- 2. About Me Section -->
+    <section id="about" class="reveal">
+        <h2 class="section-title">About Me</h2>
+        <div class="about-content">
+            <div class="about-text">
+                <h3>Electronics & Communication Engineering Student</h3>
+                <p>I am a first-year Electronics and Communication Engineering student at Sri Eshwar College of Engineering. I am passionate about software development, data science, web technologies, and problem-solving.</p>
+                <p>I continuously improve my technical skills through building hands-on projects, earning professional certifications, and engaging in competitive programming. I love exploring the intersections of hardware, web design, and computational data processing.</p>
+            </div>
+            <div class="about-quick-stats">
+                <div class="glass-card stat-box">
+                    <div class="stat-num" data-val="1250">0</div>
+                    <div class="stat-label">Coding Problems Solved</div>
+                </div>
+                <div class="glass-card stat-box">
+                    <div class="stat-num" data-val="7">0</div>
+                    <div class="stat-label">Certifications Completed</div>
+                </div>
+                <div class="glass-card stat-box">
+                    <div class="stat-num" data-val="871">8.71</div>
+                    <div class="stat-label">Engineering CGPA</div>
+                </div>
+                <div class="glass-card stat-box">
+                    <div class="stat-num" data-val="2">0</div>
+                    <div class="stat-label">Completed Major Projects</div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 3. Education Section -->
+    <section id="education" class="reveal">
+        <h2 class="section-title">Education Timeline</h2>
+        <div class="timeline">
+            <!-- college card -->
+            <div class="timeline-item reveal">
+                <div class="timeline-dot"></div>
+                <div class="glass-card timeline-card">
+                    <div class="timeline-header">
+                        <h3 class="timeline-title">Sri Eshwar College of Engineering</h3>
+                        <span class="timeline-duration">2025 – 2029</span>
+                    </div>
+                    <div class="timeline-meta">
+                        <span><i data-lucide="graduation-cap"></i> B.E. Electronics and Communication Engineering</span>
+                        <span><i data-lucide="award"></i> CGPA: 8.71</span>
+                    </div>
+                </div>
+            </div>
+            
+            <!-- school 12th card -->
+            <div class="timeline-item reveal">
+                <div class="timeline-dot"></div>
+                <div class="glass-card timeline-card">
+                    <div class="timeline-header">
+                        <h3 class="timeline-title">Vivekanandha Vidyalaya Matric Hr. Sec. School</h3>
+                        <span class="timeline-duration">2024 – 2025</span>
+                    </div>
+                    <div class="timeline-meta">
+                        <span><i data-lucide="book-open"></i> Higher Secondary (12th)</span>
+                        <span><i data-lucide="award"></i> Score: 97.7%</span>
+                    </div>
+                </div>
+            </div>
+
+            <!-- school 10th card -->
+            <div class="timeline-item reveal">
+                <div class="timeline-dot"></div>
+                <div class="glass-card timeline-card">
+                    <div class="timeline-header">
+                        <h3 class="timeline-title">Shree Kamadhenu Matric High School</h3>
+                        <span class="timeline-duration">2022 – 2023</span>
+                    </div>
+                    <div class="timeline-meta">
+                        <span><i data-lucide="book-open"></i> SSLC (10th)</span>
+                        <span><i data-lucide="award"></i> Score: 96%</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 4. Skills Section -->
+    <section id="skills" class="reveal">
+        <h2 class="section-title">My Skills</h2>
+        <div class="skills-grid">
+            <!-- Programming Languages -->
+            <div class="glass-card skills-category reveal">
+                <h3><i data-lucide="code-2"></i> Languages</h3>
+                
+                <div class="skill-card">
+                    <div class="skill-info">
+                        <span>Python</span>
+                        <span>90%</span>
+                    </div>
+                    <div class="skill-progress-bar">
+                        <div class="skill-progress" data-percent="90"></div>
+                    </div>
+                </div>
+
+                <div class="skill-card">
+                    <div class="skill-info">
+                        <span>C Language</span>
+                        <span>85%</span>
+                    </div>
+                    <div class="skill-progress-bar">
+                        <div class="skill-progress" data-percent="85"></div>
+                    </div>
+                </div>
+
+                <div class="skill-card">
+                    <div class="skill-info">
+                        <span>C++</span>
+                        <span>75%</span>
+                    </div>
+                    <div class="skill-progress-bar">
+                        <div class="skill-progress" data-percent="75"></div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Databases -->
+            <div class="glass-card skills-category reveal">
+                <h3><i data-lucide="database"></i> Databases</h3>
+
+                <div class="skill-card">
+                    <div class="skill-info">
+                        <span>MongoDB</span>
+                        <span>80%</span>
+                    </div>
+                    <div class="skill-progress-bar">
+                        <div class="skill-progress" data-percent="80"></div>
+                    </div>
+                </div>
+
+                <div class="skill-card">
+                    <div class="skill-info">
+                        <span>MySQL</span>
+                        <span>75%</span>
+                    </div>
+                    <div class="skill-progress-bar">
+                        <div class="skill-progress" data-percent="75"></div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Tools & Platforms -->
+            <div class="glass-card skills-category reveal">
+                <h3><i data-lucide="settings"></i> Tools & Platforms</h3>
+
+                <div class="skill-card">
+                    <div class="skill-info">
+                        <span>Git</span>
+                        <span>85%</span>
+                    </div>
+                    <div class="skill-progress-bar">
+                        <div class="skill-progress" data-percent="85"></div>
+                    </div>
+                </div>
+
+                <div class="skill-card">
+                    <div class="skill-info">
+                        <span>GitHub</span>
+                        <span>85%</span>
+                    </div>
+                    <div class="skill-progress-bar">
+                        <div class="skill-progress" data-percent="85"></div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Leadership -->
+            <div class="glass-card skills-category reveal">
+                <h3><i data-lucide="users"></i> Leadership</h3>
+
+                <div class="skill-card">
+                    <div class="skill-info">
+                        <span>Event Management</span>
+                        <span>85%</span>
+                    </div>
+                    <div class="skill-progress-bar">
+                        <div class="skill-progress" data-percent="85"></div>
+                    </div>
+                </div>
+
+                <div class="skill-card">
+                    <div class="skill-info">
+                        <span>Public Speaking</span>
+                        <span>80%</span>
+                    </div>
+                    <div class="skill-progress-bar">
+                        <div class="skill-progress" data-percent="80"></div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 5. Projects Section -->
+    <section id="projects" class="reveal">
+        <h2 class="section-title">Featured Projects</h2>
+        <div class="projects-grid">
+            <!-- Project 1 -->
+            <div class="glass-card project-card reveal">
+                <div class="project-img-wrapper">
+                    <img src="assets/project1.png" alt="Professional Job Scraper and Portal">
+                </div>
+                <div class="project-body">
+                    <h3 class="project-title">Professional Job Scraper and Portal</h3>
+                    <div class="project-desc">
+                        <p>Built a job scraping web application that collects job listings from multiple websites.</p>
+                        <ul>
+                            <li>Implemented web scraping using Python.</li>
+                            <li>Extracted, cleaned, and processed job-related data.</li>
+                            <li>Developed a user-friendly interface for browsing jobs.</li>
+                        </ul>
+                    </div>
+                    <div class="project-tags">
+                        <span class="project-tag">Python</span>
+                        <span class="project-tag">Django</span>
+                        <span class="project-tag">MongoDB</span>
+                        <span class="project-tag">Web Scraping</span>
+                    </div>
+                    <div class="project-links">
+                        <a href="https://github.com" target="_blank" rel="noopener noreferrer" class="project-link">
+                            <i data-lucide="github"></i> Source Code
+                        </a>
+                        <a href="#" class="project-link">
+                            <i data-lucide="external-link"></i> Live Demo
+                        </a>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Project 2 -->
+            <div class="glass-card project-card reveal">
+                <div class="project-img-wrapper">
+                    <img src="assets/project2.png" alt="Library Management System">
+                </div>
+                <div class="project-body">
+                    <h3 class="project-title">Library Management System</h3>
+                    <div class="project-desc">
+                        <p>Developed an automated system to manage library records efficiently and process datasets.</p>
+                        <ul>
+                            <li>Processed Kaggle dataset containing missing return dates.</li>
+                            <li>Identified overdue books automatically.</li>
+                            <li>Developed robust book tracking and transaction features.</li>
+                        </ul>
+                    </div>
+                    <div class="project-tags">
+                        <span class="project-tag">HTML</span>
+                        <span class="project-tag">CSS</span>
+                        <span class="project-tag">Django</span>
+                        <span class="project-tag">Data Cleaning</span>
+                    </div>
+                    <div class="project-links">
+                        <a href="https://github.com" target="_blank" rel="noopener noreferrer" class="project-link">
+                            <i data-lucide="github"></i> Source Code
+                        </a>
+                        <a href="#" class="project-link">
+                            <i data-lucide="external-link"></i> Live Demo
+                        </a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 6. Certifications Section -->
+    <section id="certifications" class="reveal">
+        <h2 class="section-title">Certifications</h2>
+        <div class="certs-grid">
+            
+            <div class="glass-card cert-card reveal">
+                <div class="cert-icon"><i data-lucide="shield-check"></i></div>
+                <h3 class="cert-name">C Programming Basics</h3>
+                <div class="cert-meta">
+                    <span class="cert-issuer">Infosys Springboard</span>
+                    <span class="cert-year">2025</span>
+                </div>
+            </div>
+
+            <div class="glass-card cert-card reveal">
+                <div class="cert-icon"><i data-lucide="cpu"></i></div>
+                <h3 class="cert-name">Introduction to IoT</h3>
+                <div class="cert-meta">
+                    <span class="cert-issuer">Simplilearn</span>
+                    <span class="cert-year">2025</span>
+                </div>
+            </div>
+
+            <div class="glass-card cert-card reveal">
+                <div class="cert-icon"><i data-lucide="shield-check"></i></div>
+                <h3 class="cert-name">C Programming 101</h3>
+                <div class="cert-meta">
+                    <span class="cert-issuer">Infosys Springboard</span>
+                    <span class="cert-year">2025</span>
+                </div>
+            </div>
+
+            <div class="glass-card cert-card reveal">
+                <div class="cert-icon"><i data-lucide="layout"></i></div>
+                <h3 class="cert-name">Figma</h3>
+                <div class="cert-meta">
+                    <span class="cert-issuer">Simplilearn</span>
+                    <span class="cert-year">2025</span>
+                </div>
+            </div>
+
+            <div class="glass-card cert-card reveal">
+                <div class="cert-icon"><i data-lucide="bar-chart-2"></i></div>
+                <h3 class="cert-name">Foundation of Data Science</h3>
+                <div class="cert-meta">
+                    <span class="cert-issuer">Analytics Vidhya</span>
+                    <span class="cert-year">2025</span>
+                </div>
+            </div>
+
+            <div class="glass-card cert-card reveal">
+                <div class="cert-icon"><i data-lucide="terminal"></i></div>
+                <h3 class="cert-name">The Joy of Computing Using Python</h3>
+                <div class="cert-meta">
+                    <span class="cert-issuer">NPTEL</span>
+                    <span class="cert-year">2025</span>
+                </div>
+            </div>
+
+            <div class="glass-card cert-card reveal">
+                <div class="cert-icon"><i data-lucide="code"></i></div>
+                <h3 class="cert-name">Mastering DSA using C and C++</h3>
+                <div class="cert-meta">
+                    <span class="cert-issuer">Udemy</span>
+                    <span class="cert-year">2025</span>
+                </div>
+            </div>
+
+        </div>
+    </section>
+
+    <!-- 7. Achievements Section -->
+    <section id="achievements" class="reveal">
+        <h2 class="section-title">Key Achievements</h2>
+        <div class="achievements-grid">
+            
+            <div class="glass-card achievement-card reveal">
+                <div class="achievement-icon"><i data-lucide="award"></i></div>
+                <div class="achievement-number count-up" data-target="250">0</div>
+                <h3 class="achievement-title">Problems on CodeChef</h3>
+            </div>
+
+            <div class="glass-card achievement-card reveal">
+                <div class="achievement-icon"><i data-lucide="zap"></i></div>
+                <div class="achievement-number count-up" data-target="60">0</div>
+                <h3 class="achievement-title">Problems on LeetCode</h3>
+            </div>
+
+            <div class="glass-card achievement-card reveal">
+                <div class="achievement-icon"><i data-lucide="terminal"></i></div>
+                <div class="achievement-number count-up" data-target="900">0</div>
+                <h3 class="achievement-title">Problems on Skillrack</h3>
+            </div>
+
+            <div class="glass-card achievement-card reveal">
+                <div class="achievement-icon"><i data-lucide="trophy"></i></div>
+                <div class="achievement-number count-up" data-target="50">0</div>
+                <h3 class="achievement-title">Problems on Codeforces</h3>
+            </div>
+
+        </div>
+    </section>
+
+    <!-- 8. Contact Section -->
+    <section id="contact" class="reveal">
+        <h2 class="section-title">Get In Touch</h2>
+        <div class="contact-container">
+            <!-- info column -->
+            <div class="contact-info-panel reveal">
+                <h3>Contact Information</h3>
+                <p>Have an interesting project, internship opportunity, or hackathon team invite? Feel free to reach out using the contact information or fill the direct form.</p>
+                
+                <div class="contact-details">
+                    <div class="contact-card-item">
+                        <div class="contact-card-icon"><i data-lucide="phone"></i></div>
+                        <div class="contact-card-text">
+                            <h4>Phone</h4>
+                            <p>+91 9789375291</p>
+                        </div>
+                    </div>
+
+                    <div class="contact-card-item">
+                        <div class="contact-card-icon"><i data-lucide="mail"></i></div>
+                        <div class="contact-card-text">
+                            <h4>Email</h4>
+                            <p><a href="mailto:mohanapriya.p2025ece@sece.ac.in">mohanapriya.p2025ece@sece.ac.in</a></p>
+                        </div>
+                    </div>
+
+                    <div class="contact-card-item">
+                        <div class="contact-card-icon"><i data-lucide="map-pin"></i></div>
+                        <div class="contact-card-text">
+                            <h4>Location</h4>
+                            <p>Tamil Nadu, India</p>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="contact-social-section">
+                    <h4>Connect on Socials</h4>
+                    <div class="hero-socials">
+                        <a href="https://linkedin.com" target="_blank" rel="noopener noreferrer" class="social-icon" aria-label="LinkedIn">
+                            <i data-lucide="linkedin"></i>
+                        </a>
+                        <a href="https://github.com" target="_blank" rel="noopener noreferrer" class="social-icon" aria-label="GitHub">
+                            <i data-lucide="github"></i>
+                        </a>
+                    </div>
+                </div>
+            </div>
+
+            <!-- form column -->
+            <div class="glass-card contact-form-panel reveal">
+                <form class="contact-form" id="portfolio-contact-form">
+                    <div class="form-group-row">
+                        <div class="form-group">
+                            <label for="contact-name">Name</label>
+                            <input type="text" id="contact-name" class="form-input" placeholder="Your Name" required>
+                        </div>
+                        <div class="form-group">
+                            <label for="contact-email">Email</label>
+                            <input type="email" id="contact-email" class="form-input" placeholder="yourname@email.com" required>
+                        </div>
+                    </div>
+                    <div class="form-group">
+                        <label for="contact-subject">Subject</label>
+                        <input type="text" id="contact-subject" class="form-input" placeholder="Subject of discussion" required>
+                    </div>
+                    <div class="form-group">
+                        <label for="contact-message">Message</label>
+                        <textarea id="contact-message" class="form-input" placeholder="Your message here..." required></textarea>
+                    </div>
+                    <button type="submit" class="btn btn-primary" id="btn-submit-contact">
+                        Send Message <i data-lucide="send"></i>
+                    </button>
+                </form>
+            </div>
+        </div>
+    </section>
+
+    <!-- Toast Notification (Popup for form submissions) -->
+    <div class="toast" id="submit-toast">
+        <i data-lucide="check-circle-2"></i>
+        <div class="toast-text">Message sent successfully!</div>
+    </div>
+
+    <!-- Scroll to top button -->
+    <button class="scroll-top-btn" id="scroll-top" aria-label="Scroll to Top">
+        <i data-lucide="chevron-up"></i>
+    </button>
+
+    <!-- FOOTER -->
+    <footer>
+        <div class="footer-content">
+            <div class="logo">MOHANAPRIYA.P</div>
+            <div class="footer-links">
+                <a href="#hero" class="footer-link">Home</a>
+                <a href="#about" class="footer-link">About</a>
+                <a href="#education" class="footer-link">Education</a>
+                <a href="#skills" class="footer-link">Skills</a>
+                <a href="#projects" class="footer-link">Projects</a>
+                <a href="#contact" class="footer-link">Contact</a>
+            </div>
+        </div>
+        <div class="footer-copyright">
+            <p>&copy; 2026 Mohanapriya P. All rights reserved. | Designed & Built with <i data-lucide="heart" style="width: 14px; height: 14px; display: inline; color: #ef4444; fill: #ef4444; vertical-align: middle;"></i> for Hackathons & Professional Placement</p>
+        </div>
+    </footer>
+
+    <!-- JavaScript File -->
+    <script src="script.js"></script>
+</body>
+</html>
